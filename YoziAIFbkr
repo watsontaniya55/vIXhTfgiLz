@@ -1,0 +1,18 @@
+```python
+import random
+
+options = ["đi chơi", "học bài", "xem phim", "đi ăn", "đi du lịch"]
+task = random.choice(options)
+
+if task == "đi chơi":
+    print("Hôm nay bạn nên đi chơi cùng bạn bè!")
+elif task == "học bài":
+    print("Đừng lười học, hãy cố gắng hết mình!")
+elif task == "xem phim":
+    print("Chọn một bộ phim hay để thưởng thức nhé!")
+elif task == "đi ăn":
+    print("Tìm một quán ăn ngon và thưởng thức món ăn ngon nhé!")
+else:
+    print("Hãy lên kế hoạch cho chuyến du lịch sắp tới!")
+
+```
